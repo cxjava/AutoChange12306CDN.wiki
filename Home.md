@@ -1,1 +1,1 @@
-[Fiddler设置教程](http://www.baidu.com)
+[Fiddler设置教程](https://github.com/cxjava/AutoChange12306CDN/wiki/Fiddler%E8%AE%BE%E7%BD%AE%E6%95%99%E7%A8%8B)
